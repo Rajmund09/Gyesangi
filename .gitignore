@@ -1,0 +1,25 @@
+# Gradle & Build outputs
+*.iml
+.gradle/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio / IntelliJ
+.idea/
+*.ipr
+*.iws
+
+# Signed binaries & APKs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+
+# OS / Misc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Calibre</string>
+    <string name="brand_subtitle">CALC</string>
+    <string name="toggle_theme">Toggle theme</string>
+    <string name="error_division_by_zero">Cannot divide by zero</string>
+    <string name="error_invalid_expression">Invalid expression</string>
+    <string name="error_overflow">Value out of range</string>
+    <string name="cd_delete">Delete last character</string>
+    <string name="cd_clear">Clear all</string>
+    <string name="cd_toggle_sign">Toggle positive or negative</string>
+    <string name="cd_percent">Percent</string>
+    <string name="cd_equals">Equals</string>
+</resources>
