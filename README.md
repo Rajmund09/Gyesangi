@@ -12,6 +12,12 @@
 </p>
 
 <p>
+  <a href="https://github.com/Rajmund09/Gyesangi/releases/latest">
+    <img src="https://img.shields.io/badge/Download%20APK-v1.0.0%20(7.4%20MB)-ED6454?style=for-the-badge&logo=android&logoColor=white" alt="Download APK v1.0.0" />
+  </a>
+</p>
+
+<p>
   Switch seamlessly between a <strong>Retro 3D</strong> tactile hardware aesthetic and a <strong>Classic Minimal</strong> editorial interface — backed by an exact <code>BigDecimal</code> Shunting-Yard parser, synthesized low-latency sound profiles, scientific mode, calculation history, and an offline currency converter.
 </p>
 
@@ -138,7 +144,23 @@ app/src/test/java/com/calibre/calculator/
 
 ---
 
-## Getting Started
+## Download & Install
+
+Grab the signed release APK from **[GitHub Releases](https://github.com/Rajmund09/Gyesangi/releases/latest)**:
+
+| Detail | Value |
+|---|---|
+| **Version** | `1.0.0` |
+| **APK Size** | `7.4 MB` |
+| **Minimum Android** | Android `8.0` (API `26+`) |
+
+1. Download `Calibre-v1.0.0.apk` (or `app-release.apk`) from the latest release.
+2. Open the file on your Android device.
+3. If prompted, allow **Install from unknown sources** and complete installation.
+
+---
+
+## Getting Started (Build from Source)
 
 1. **Clone the repository:**
    ```bash
